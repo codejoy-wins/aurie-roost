@@ -64,7 +64,7 @@ export default function HomePage() {
         <a href="/" className={styles.brand}>
           <img
             className={styles.brandMark}
-            src="/images/moltendelta.png"
+            src="/images/kineticdelta.png"
             alt=""
             width="44"
             height="44"
